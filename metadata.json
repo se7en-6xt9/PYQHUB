@@ -1,0 +1,5 @@
+{
+  "name": "The Research Nexus",
+  "description": "An immersive, premium research portal featuring scrollytelling, anti-grid layouts, and advanced AI-driven research tools.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
